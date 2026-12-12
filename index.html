@@ -17,7 +17,7 @@
   #result p{color:inherit}
   #result .row{padding:5px 0}
 }
-header{background:white;padding-top:0;padding-bottom:0}
-.brand-logo{display:block;width:200px;max-width:100%;height:auto}
-</style><header><img class="brand-logo" src="marina-korsakova.png?v=2" width="550" height="286" alt="Марина Корсакова"></header>
+header{background:transparent;padding-top:0;padding-bottom:0}
+.brand-logo{display:block;width:405px;max-width:100%;height:auto;filter:url(#logo-background);mix-blend-mode:multiply}
+</style><header><svg width="0" height="0" aria-hidden="true" style="position:absolute"><filter id="logo-background" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="1.05372"/><feFuncG type="linear" slope="1.05372"/><feFuncB type="linear" slope="1.01594"/></feComponentTransfer></filter></svg><img class="brand-logo" src="marina-korsakova.png?v=3" width="405" height="103" alt="Марина Корсакова. Финансовые инструменты для бизнеса"></header>
 <main><section class="hero"><h1>Калькулятор стоимости<br>консультации</h1><p id="intro">Рассчитайте цену сессии с учётом расходов, рабочего времени и желаемого дохода.</p></section><div class="layout"><section class="card"><nav id="steps"></nav><div id="panel"></div></section><aside aria-live="polite" id="result"></aside></div></main><footer><label><input type="checkbox" id="save"> Сохранять мои параметры в этом браузере</label><p>Расчёт служит ориентиром. Фактический доход зависит от загрузки и расходов практики.</p></footer><script src="calculator.js"></script></html>
